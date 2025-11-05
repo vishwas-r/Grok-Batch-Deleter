@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Grok Multi-Page Deleter (Files/Links/Chats)
+// @name         Grok Batch Deleter
 // @namespace    http://tampermonkey.net/
 // @version      1.0
 // @description  Batch delete across Grok pages: files, share links, deleted chats. Low memory consumption exceptions.
