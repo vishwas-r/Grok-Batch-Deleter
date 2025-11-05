@@ -1,5 +1,5 @@
 # **Grok Batch Deleter**  
-*Smart, Safe, and Beautiful Multi-Page Cleanup Tool*
+*Bulk delete files, share links, and deleted chats from Grok in safe batches. Auto-scrolls to load more, skips your exceptions (e.g., .pdf, "important"), and shows live progress. Fast, smart, and beautiful.*
 
 ---
 
@@ -12,6 +12,8 @@
 - **Deleted Chats** (`https://grok.com/deleted-conversations`)
 
 It features a **beautiful UI, real-time progress, smart exceptions and low-memory processing** — perfect for cleaning up hundreds or thousands of items **without crashing your browser**.
+
+![Grok Batch Deleter - Delete Files, Links & Deleted Chats in Batches / Bulk](https://github.com/vishwas-r/Grok-Batch-Deleter/blob/main/screenshots/screenshot-1.png?raw=true)
 
 ---
 
