@@ -54,7 +54,9 @@ This script **avoids that** by:
 ## Installation
 
 1. Install **[Tampermonkey](https://www.tampermonkey.net/)** (Chrome/Edge) or **Greasemonkey** (Firefox).
-2. - Open Tampermonkey → **Create a new script**  
+2. Install script from **[Greasy Fork](https://greasyfork.org/en/scripts/554846-grok-batch-deleter)**
+3. OR
+   - Open Tampermonkey → **Create a new script**  
    - **Paste the full script** → Save
 
 ---
